@@ -1,0 +1,116 @@
+/*
+******* LIMPAR FORMATAÇÕES ******
+*/
+*{
+    margin: 0;
+    padding: 0;
+}
+/*
+******* FORMATAÇÕES GENERICAS ******
+*/
+body{
+    font-size: 16px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: #c4c4c4;
+}
+
+h1{
+    color: #030303;
+    font-size: 40px;
+}
+
+h2{
+    color: #120a57;
+}
+
+h3{
+    color: #565656;
+    background-color: #cccccc;
+    padding: 5px;
+}
+
+/*
+******* HEADER ******
+*/
+#header{
+    background-color: #1e4771;
+    padding: 15px;
+    text-align: center;
+}
+
+#logo, #menu{
+    padding: 10px;    
+}
+
+#header a:link, #header a:visited{
+    color: #FFFFFF;
+    padding: 8px 12px;
+}
+
+#header a:hover{
+    color: #0066cc;
+    background: #ffffff;
+    text-decoration: none;
+}
+/*
+******* CONTENT ******
+*/
+
+#content{
+    width: 920px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+#posts{
+    width: 660px;
+    margin: auto;
+}
+
+.post{
+    padding: 20px;
+    margin-bottom: 20px;
+    background: #f7f7f7;
+    text-align: justify;
+}
+
+.data-post{
+    border-bottom: 1px solid #0066cc;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.img-post{
+    width: 620px;
+ }
+
+.img-post2{
+    width: 620px;
+}
+
+/*
+******* FORMATAÇÃO LINKS ******
+*/
+a{
+    text-decoration: none;
+}
+
+a:link, a:visited{
+    color: #0066cc;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+/*
+******* FOOTER ******
+*/
+
+#footer{
+    clear:both;
+    text-align: center;
+    padding: 15px;
+    color: #120a57;
+}

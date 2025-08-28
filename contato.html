@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifolio Pessoal</title>
+    <link rel="shortcut icon" href="imagens/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+    <div id="header">
+        <div id="logo">
+            <h1 style="color: #030300; font-size: 40px;">Um pouco Sobre mim</h1>
+        </div>
+    
+        <div id="menu">
+            <a href="index.html">Sobre mim</a>
+            <a href="formacao.html">Formação</a>
+            <a href="portifolio.html">Portifólio</a>
+            <a href="contato.html">Contato</a><br>
+        </div>
+
+    </div>
+
+    <div id="content">
+
+        <div id="post">
+
+            <!-- abertura bloco conteudo -->
+            <div class="post">
+                <div class="container">
+        <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Contato</h2>
+        <p class="text-center text-gray-600 mb-8">
+            Preencha o formulário abaixo para enviar sua mensagem.  
+        </p>
+        <form id="contactForm" class="space-y-6">
+            <div class="form-group">
+                <label for="name" class="block text-sm mb-2">Nome</label>
+                <input type="text" id="name" name="name" placeholder="Seu nome" required class="rounded-lg">
+            </div>
+            <div class="form-group">
+                <label for="email" class="block text-sm mb-2">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required class="rounded-lg">
+            </div>
+            <div class="form-group">
+                <label for="message" class="block text-sm mb-2">Mensagem</label>
+                <textarea id="message" name="message" rows="5" placeholder="Digite sua mensagem aqui..." required class="rounded-lg resize-none"></textarea>
+            </div>
+            <button type="submit" class="submit-btn rounded-lg">Enviar Mensagem</button>
+        </form>
+
+        <!-- Message Box -->
+        <div id="messageBox" class="message-box"></div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contactForm');
+            const messageBox = document.getElementById('messageBox');
+
+            form.addEventListener('submit', function(event) {
+                event.preventDefault(); // Impede o envio padrão do formulário
+
+                // Simula o processamento do formulário
+                const name = document.getElementById('name').value;
+                const email = document.getElementById('email').value;
+                const message = document.getElementById('message').value;
+
+                console.log('Dados do formulário:');
+                console.log('Nome:', name);
+                console.log('E-mail:', email);
+                console.log('Mensagem:', message);
+
+                // Exibe uma mensagem de sucesso
+                showMessage('Sua mensagem foi enviada com sucesso! Obrigado pelo contato.', 'success');
+
+                // Limpa os campos do formulário
+                form.reset();
+            });
+
+            function showMessage(text, type) {
+                messageBox.textContent = text;
+                messageBox.classList.remove('message-success', 'message-error');
+                messageBox.classList.add(`message-${type}`);
+                messageBox.style.display = 'block';
+
+                // Opcional: esconde a mensagem após alguns segundos
+                setTimeout(() => {
+                    messageBox.style.display = 'none';
+                }, 5000);
+            }
+        });
+    </script>
+                 <div class="post"></div>
+            </div>
+            <!--fechamento bloco de conteudo -->
+        </div>
+
+        <div id="footer">
+            5199373 - JOÃO PEDRO CARMO DE SOUZA        </div>
+
+    </div>
+</body>
+
+</html>
